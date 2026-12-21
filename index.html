@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unit 6 Make a difference ฝึกออกเสียง</title>
-<meta name="claude:search" content="แอพฝึกฟังและออกเสียงคำศัพท์ภาษาอังกฤษ Unit 6 Make a difference หัวข้อ Volunteering สำหรับห้องเรียนครูกานต์พิชชา นักเรียนฟังคำ กดไมค์พูดตาม ระบบให้ดาวตามความแม่นยำ แบ่งเป็น 4 ด่าน Problems, Organizations, Actions และ Motivation พร้อมคำแปลไทยและรูปประกอบ สไตล์แอพเรียนภาษาแบบเกม มีแผนที่ด่าน สะสมดาว และหน้าสรุปคะแนน">
+<meta name="claude:search" content="แอพฝึกฟังและออกเสียงคำศัพท์ภาษาอังกฤษ Unit 6 Make a difference หัวข้อ Volunteering สำหรับห้องเรียนครูกานต์พิชชา นักเรียนกรอกเลขประจำตัว ฟังคำ ดูคำอ่านโฟเนติก กดไมค์พูดตาม ระบบให้ดาวตามความแม่นยำ แบ่งเป็น 4 ด่าน มีเกมดาวโบนัส หน้าสรุปคะแนนเต็ม 15 สไตล์แอพเรียนภาษาแบบเกม">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Nunito:wght@600;800;900&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff8e7,#141a2e);--card:light-dark(#ffffff,#1f2740);--ink:light-dark(#1b2340,#f3f5ff);--mute:light-dark(#5d6480,#a9b0cc);
@@ -18,90 +18,111 @@ h1,h2,h3,.th{font-family:Mitr,Nunito,sans-serif;font-weight:500}
 h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:0}
 h2{font-size:clamp(22px,4vw,30px);line-height:1.15;margin:0}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
 .top{background:var(--navy);color:#fff}
-.top .wrap{display:flex;align-items:center;gap:12px;min-height:60px}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:60px}
 .brand{font-family:Mitr;font-size:17px;flex:1;line-height:1.2}
 .brand small{display:block;color:var(--sun);font-size:13px}
-.pill{display:flex;align-items:center;gap:6px;background:#ffffff1a;border-radius:99px;padding:6px 12px;font-weight:900}
+.pill{display:flex;align-items:center;gap:6px;background:#ffffff1a;border-radius:99px;padding:6px 12px;font-weight:900;white-space:nowrap}
 .star{color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:16px;font-weight:900;font-size:17px;letter-spacing:.3px;background:var(--c,var(--sky));color:#fff;box-shadow:0 5px 0 var(--s,#1a6fb3);transition:transform .08s,box-shadow .08s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:16px;font-weight:900;font-size:17px;background:var(--c,var(--sky));color:#fff;box-shadow:0 5px 0 var(--s,#1a6fb3);transition:transform .08s,box-shadow .08s;text-decoration:none;font-family:Nunito,Mitr,sans-serif}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--s,#1a6fb3)}
 .btn.ghost{background:var(--card);color:var(--ink);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
-.btn.ok{--c:var(--ok);--s:#1f8040}.btn.sun{--c:var(--sun);--s:#d99a00;color:var(--navy)}
-.btn[disabled]{opacity:.5;pointer-events:none}
+.btn.ok{--c:var(--ok);--s:#1f8040}.btn.sun{--c:var(--sun);--s:#d99a00;color:var(--navy)}.btn.navy{--c:var(--navy);--s:#000}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.open{background:var(--coral);color:#fff}
+.open .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:10px;padding-bottom:12px;font-family:Mitr;font-size:15px}
+.open p{margin:0;flex:1 1 260px}
+.open .btn{min-height:44px;font-size:15px;padding:8px 16px;--c:#fff;--s:#b2352b;color:var(--coral)}
 .hero{background:var(--sun);color:var(--navy)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:16px;align-items:center;padding-top:24px;padding-bottom:28px}
-.hero p{margin:8px 0 14px;font-family:Mitr;font-size:16px}
-.namebox{display:flex;gap:8px;flex-wrap:wrap}
-.namebox input{flex:1 1 180px;font:16px Mitr;padding:12px 14px;border-radius:14px;border:3px solid var(--navy);background:#fff;color:var(--navy);min-height:48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:16px;align-items:center;padding-top:22px;padding-bottom:26px}
+.hero p{margin:8px 0 12px;font-family:Mitr;font-size:16px}
+.who{display:grid;gap:8px;max-width:460px}
+.who label{font:14px Mitr}
+.who .r{display:flex;gap:8px;flex-wrap:wrap}
+.who input{flex:1 1 160px;font:16px Mitr;padding:11px 14px;border-radius:14px;border:3px solid var(--navy);background:#fff;color:var(--navy);min-height:48px}
+.who .msg{font:14px Mitr;min-height:20px}
 .mascot{width:100%;height:auto}
-@media(max-width:560px){.hero .wrap{grid-template-columns:minmax(0,1fr) 110px}}
-.mode{display:inline-flex;gap:6px;align-items:center;font:13px Mitr;background:var(--navy);color:#fff;border-radius:99px;padding:4px 12px;margin-top:12px}
-.path{position:relative;padding:30px 0 20px;display:grid;gap:22px}
-.node{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;width:min(100%,520px)}
-.node:nth-child(even){margin-left:auto;grid-template-columns:minmax(0,1fr) auto;text-align:right}
-.node:nth-child(even) .disc{order:2}
-.disc{width:104px;height:104px;border-radius:50%;background:var(--c);box-shadow:0 8px 0 var(--s);display:grid;place-items:center;font-size:46px;position:relative;transition:transform .1s}
+@media(max-width:560px){.hero .wrap{grid-template-columns:minmax(0,1fr) 96px}}
+.mode{display:inline-flex;gap:6px;align-items:center;font:13px Mitr;background:var(--navy);color:#fff;border-radius:99px;padding:4px 12px;margin-top:10px}
+.path{padding:30px 0 20px;display:grid;gap:24px}
+.node{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;width:min(100%,540px)}
+.node:nth-child(even){margin-left:auto}
+.disc{width:100px;height:100px;border-radius:50%;background:var(--c);box-shadow:0 8px 0 var(--s);display:grid;place-items:center;font-size:44px;position:relative;transition:transform .1s}
 .disc:active{transform:translateY(6px);box-shadow:0 2px 0 var(--s)}
 .disc .n{position:absolute;top:-6px;left:-6px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:900 16px Nunito;display:grid;place-items:center;border:3px solid var(--bg)}
+.disc .ck{position:absolute;bottom:-4px;right:-4px;width:32px;height:32px;border-radius:50%;background:var(--ok);color:#fff;font:900 18px Nunito;display:grid;place-items:center;border:3px solid var(--bg)}
 .node h3{margin:0;font-size:21px;line-height:1.2}
-.node .en{font-weight:900;color:var(--c2);font-size:15px}
+.node .en{font-weight:900;color:var(--c);font-size:15px}
 .meter{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:8px}
 .meter i{display:block;height:100%;background:var(--gold);border-radius:9px}
 .node .meta{font:14px Mitr;color:var(--mute);margin-top:4px}
+.bonus{margin-top:10px;min-height:44px;padding:6px 14px;font-size:14px;border-radius:12px;--c:var(--navy);--s:#000}
 .links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding:10px 0 40px}
-/* lesson */
 .lbar{display:flex;align-items:center;gap:12px;padding:16px 0}
 .x{width:44px;height:44px;border-radius:12px;font-size:26px;color:var(--mute);display:grid;place-items:center}
 .prog{flex:1;height:18px;background:var(--line);border-radius:99px;overflow:hidden}
 .prog i{display:block;height:100%;background:var(--c);border-radius:99px;transition:width .35s;box-shadow:inset 0 -5px 0 #0000001a}
 .combo{font-weight:900;color:var(--orange);min-width:44px;text-align:right}
 .tag{font:15px Mitr;color:var(--mute);margin:4px 0 12px}
-.card{background:var(--card);border:3px solid var(--line);border-radius:28px;padding:22px 18px 26px;text-align:center;box-shadow:0 6px 0 var(--line)}
-.pic{width:150px;height:150px;margin:0 auto 10px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-size:76px;box-shadow:inset 0 -10px 0 #0000001f}
+.card{background:var(--card);border:3px solid var(--line);border-radius:28px;padding:22px 18px 24px;text-align:center;box-shadow:0 6px 0 var(--line)}
+.pic{width:140px;height:140px;margin:0 auto 10px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-size:72px;box-shadow:inset 0 -10px 0 #0000001f}
 .word{font-size:clamp(30px,7vw,46px);font-weight:900;line-height:1.1;margin:4px 0;overflow-wrap:anywhere}
+.ipa{font:600 20px 'Noto Sans','Segoe UI','Lucida Sans Unicode',sans-serif;color:var(--c);margin:4px 0}
 .thw{font:20px Mitr;color:var(--mute)}
-.listen{display:flex;gap:12px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.listen{display:flex;gap:12px;justify-content:center;margin-top:16px;flex-wrap:wrap}
 .sp{width:64px;height:64px;border-radius:18px;font-size:28px;--c:var(--sky);--s:#1a6fb3;padding:0}
 .sp.slow{--c:#7fc4ff;--s:#3c8fd6}
-.mic{width:96px;height:96px;border-radius:50%;margin:24px auto 6px;display:grid;place-items:center;--c:var(--coral);--s:#c23b30;padding:0}
+.mic{width:96px;height:96px;border-radius:50%;margin:22px auto 6px;display:grid;place-items:center;--c:var(--coral);--s:#c23b30;padding:0}
 .mic svg{width:42px;height:42px}
 .mic.on{animation:pulse 1s infinite}
 @keyframes pulse{0%{box-shadow:0 5px 0 var(--s),0 0 0 0 #ff5d4f88}100%{box-shadow:0 5px 0 var(--s),0 0 0 22px #ff5d4f00}}
 .hint{font:15px Mitr;color:var(--mute);min-height:24px}
-.heard{font:17px Mitr;min-height:26px;color:var(--ink)}
+.heard{font:17px Mitr;min-height:26px}
 .self{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .fb{position:fixed;left:0;right:0;bottom:0;padding:18px 0 22px;transform:translateY(110%);transition:transform .25s;z-index:5}
 .fb.show{transform:none}
 .fb.good{background:var(--okbg)}.fb.try{background:var(--badbg)}
 .fb .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+@media(max-width:520px){.fb .wrap{grid-template-columns:minmax(0,1fr)}.fbb .btn{flex:1}}
 .fb h3{margin:0;font-size:22px}
 .fb.good h3{color:var(--ok)}.fb.try h3{color:var(--bad)}
 .fb p{margin:2px 0 0;font:15px Mitr}
 .fbb{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .stars{font-size:26px;letter-spacing:2px}
 .stars .off{color:var(--line)}
-.skip{margin-top:16px;color:var(--mute);font:15px Mitr;min-height:44px;padding:0 12px}
-/* summary */
-.big{text-align:center;padding:26px 0 8px}
+.big{text-align:center;padding:24px 0 8px}
 .bigstars{font-size:54px;letter-spacing:4px}
 .score{font-size:64px;font-weight:900;color:var(--c);line-height:1}
+.praise{background:var(--c);color:#fff;border-radius:24px;padding:18px 20px;margin:16px 0;font-family:Mitr;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.praise .e{font-size:44px}
+.praise b{display:block;font:900 20px Nunito}
 .list{display:grid;gap:8px;margin:18px 0}
 .row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:8px 12px}
 .row .e{font-size:28px;text-align:center}
 .row b{display:block;line-height:1.2}
 .row span{font:14px Mitr;color:var(--mute)}
 .row .stars{font-size:18px}
-.acts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding:10px 0 40px}
-.bars{display:grid;gap:14px;margin:20px 0}
-.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:12px;align-items:center;font-family:Mitr}
+.acts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding:10px 0 30px}
+.bars{display:grid;gap:14px;margin:6px 0}
+.bar{display:grid;grid-template-columns:170px minmax(0,1fr) 80px;gap:12px;align-items:center;font-family:Mitr}
 .bar .t{height:22px;background:var(--line);border-radius:99px;overflow:hidden}
 .bar .t i{display:block;height:100%;border-radius:99px}
 @media(max-width:520px){.bar{grid-template-columns:minmax(0,1fr) 70px}.bar .t{grid-column:1/-1;grid-row:2}}
-.box{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:20px}
-.note{font:13px Mitr;color:var(--mute);text-align:center}
+.box{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:20px;margin-top:14px}
+.full{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center;margin:14px 0}
+.full div{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:12px 6px}
+.full b{display:block;font-size:30px;font-weight:900;line-height:1.1}
+.full span{font:13px Mitr;color:var(--mute)}
+.full .k{background:var(--navy);border-color:var(--navy);color:#fff}.full .k span{color:#ffd76b}
+.note{font:14px Mitr;color:var(--mute);text-align:center}
+.sync{font:15px Mitr;text-align:center;min-height:24px;margin:8px 0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.opt{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:14px 8px;box-shadow:0 5px 0 var(--line);display:grid;gap:4px;justify-items:center;font-weight:900;font-size:17px;line-height:1.2;min-height:120px}
+.opt .e{font-size:40px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.wrong{border-color:var(--bad);background:var(--badbg)}
 .conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
 .conf i{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:fall 2.2s ease-in forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
@@ -112,57 +133,92 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-of
 <body>
 <header class="top"><div class="wrap">
   <div class="brand">ห้องเรียนครูกานต์พิชชา<small>Unit 6 · Make a difference</small></div>
-  <div class="pill" title="ดาวทั้งหมด"><span class="star">★</span><span id="tot">0</span></div>
+  <div class="pill" title="ดาวออกเสียง + ดาวโบนัส"><span class="star">★</span><span id="tot">0</span></div>
 </div></header>
+<div class="open" id="open" hidden><div class="wrap"><p id="openT"></p><span id="openB"></span></div></div>
 <main id="app"></main>
 <div class="fb" id="fb"><div class="wrap"><div><h3 id="fbT"></h3><div class="stars" id="fbS"></div><p id="fbP"></p></div><div class="fbb" id="fbB"></div></div></div>
 <div class="conf" id="conf"></div>
 <script>
 {
+/* ===== ตั้งค่า: วางลิงก์ Web app ของ Google Apps Script ระหว่างเครื่องหมาย '' ===== */
+const API='https://script.google.com/macros/s/AKfycbzOh3PBpO2OWQEbjDpBVUGpYit-nBUu-D1uspXred4c-ftPmJ42AsTpR939A5eLPPnm-g/exec';
+const SITE='https://kanphitcha-ops.github.io/unit6-speaking/';
+const FULL=15;
+
 const MIC='<svg viewBox="0 0 24 24" fill="#fff"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M12 18v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>';
 const MASCOT='<svg class="mascot" viewBox="0 0 200 190" role="img" aria-label="หัวใจน้อยชวนพูด"><ellipse cx="100" cy="178" rx="60" ry="8" fill="#1b234022"/><path d="M100 168C40 128 18 96 18 64c0-26 20-44 42-44 18 0 32 10 40 24 8-14 22-24 40-24 22 0 42 18 42 44 0 32-22 64-82 104z" fill="#ff5d4f" stroke="#1b2340" stroke-width="5"/><ellipse cx="74" cy="76" rx="9" ry="12" fill="#1b2340"/><ellipse cx="126" cy="76" rx="9" ry="12" fill="#1b2340"/><circle cx="77" cy="72" r="3" fill="#fff"/><circle cx="129" cy="72" r="3" fill="#fff"/><ellipse cx="58" cy="98" rx="10" ry="6" fill="#ff9b8f"/><ellipse cx="142" cy="98" rx="10" ry="6" fill="#ff9b8f"/><path d="M84 102q16 18 32 0" stroke="#1b2340" stroke-width="5" fill="#fff" stroke-linecap="round"/><path d="M16 60q-10-20 6-34" stroke="#1b2340" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M184 60q10-20-6-34" stroke="#1b2340" stroke-width="5" fill="none" stroke-linecap="round"/><g transform="translate(148 6)"><rect width="50" height="30" rx="10" fill="#fff" stroke="#1b2340" stroke-width="4"/><text x="25" y="21" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="15" fill="#1b2340">Hi!</text></g></svg>';
 
+/* [คำ, ความหมาย, รูป, คำอ่าน IPA] */
 const S=[
- {th:'ปัญหาในสังคม',en:'Stage 1 · Problems',ic:'🌍',c:'#ff5d4f',s:'#c23b30',w:[
-  ['homelessness','การไร้ที่อยู่อาศัย','🏚️'],['hunger','ความหิวโหย','🍽️'],['starvation','การอดอยาก','🥣'],['illiteracy','การไม่รู้หนังสือ','📖'],['poverty','ความยากจน','🪙'],['disabled people','ผู้พิการ','♿'],['elderly people','ผู้สูงอายุ','👵'],['animal cruelty','การทารุณกรรมสัตว์','🐕'],['abandoned animals','สัตว์ที่ถูกทอดทิ้ง','🐈'],['endangered species','สัตว์ใกล้สูญพันธุ์','🐼'],['climate change','การเปลี่ยนแปลงสภาพภูมิอากาศ','🌡️'],['global warming','ภาวะโลกร้อน','🔥'],['environmental issues','ปัญหาสิ่งแวดล้อม','🌳'],['litter','ขยะ (ที่ทิ้งเกลื่อน)','🗑️'],['waste','ขยะ ของเสีย','🚮'],['pollution','มลพิษ','🏭'],['natural disasters','ภัยธรรมชาติ','🌪️']]},
- {th:'องค์กรและผู้ช่วยเหลือ',en:'Stage 2 · Organizations',ic:'🏢',c:'#2b9bf4',s:'#1a6fb3',w:[
-  ['charity','องค์กรการกุศล','💝'],['NGO','องค์กรนอกภาครัฐ','🏛️'],['non-governmental organization','องค์กรนอกภาครัฐ','🌐'],['non-profit organization','องค์กรไม่แสวงหาผลกำไร','🤝'],['shelter','สถานพักพิง','🏠'],['volunteer','อาสาสมัคร','🙋'],['drive','การรณรงค์รับบริจาค','📦']]},
- {th:'การลงมือทำ',en:'Stage 3 · Actions',ic:'🙌',c:'#ff9b1a',s:'#c76f00',w:[
-  ['volunteer','เป็นอาสาสมัคร','🦺'],['adopt','รับเลี้ยง','🐶'],['collect supplies','รวบรวมสิ่งของ','📦'],['collect clothes','รวบรวมเสื้อผ้า','👕'],['distribute food','แจกจ่ายอาหาร','🥫'],['distribute water','แจกจ่ายน้ำ','💧'],['donate money','บริจาคเงิน','💵'],['donate time','บริจาคเวลา','⏰'],['raise money','ระดมทุน','💰'],['participate','เข้าร่วม','🙋‍♀️'],['support a campaign','สนับสนุนการรณรงค์','📣'],['spend time','ใช้เวลา (ทำ…)','🕒'],['deal with','จัดการ รับมือกับ','🧰'],['tackle','จัดการ (ปัญหา)','🏈'],['address a problem','แก้ไขปัญหา','🔧'],['avoid','หลีกเลี่ยง','🚧'],['prevent','ป้องกัน','🛡️'],['end','ยุติ','🏁'],['stop','หยุด','✋'],['help','ช่วยเหลือ','🆘'],['assist','ช่วยเหลือ','🤲'],['educate','ให้ความรู้','🎓'],['teach','สอน','🧑‍🏫'],['feed','ให้อาหาร','🍼'],['protect','ปกป้อง','🐢'],['recycle','รีไซเคิล','♻️'],['share','แบ่งปัน','🍰'],['give','ให้','🎁']]},
- {th:'แรงจูงใจ',en:'Stage 4 · Motivation',ic:'💖',c:'#ee4f9f',s:'#b52a71',w:[
-  ['care about','ใส่ใจ ห่วงใย','❤️'],['feel for','เห็นใจ','🥺'],['be concerned about','เป็นห่วงเรื่อง…','😟'],['feel strongly for','รู้สึกห่วงใยอย่างมาก','💗'],['make a difference','สร้างความเปลี่ยนแปลง','✨'],['boost your confidence','เพิ่มความมั่นใจ','💪'],['improve your self-esteem','เพิ่มความภูมิใจในตนเอง','😊'],['get credits','ได้หน่วยกิต','📜'],['get points','ได้คะแนน','💯'],['improve your college application','ทำให้ใบสมัครเข้ามหาวิทยาลัยดีขึ้น','🎓'],['learn','เรียนรู้','📚'],['find new interests','ค้นพบความสนใจใหม่ๆ','🔍'],['bond','สร้างความผูกพัน','🫂'],['create team spirit','สร้างจิตวิญญาณการทำงานเป็นทีม','🏆'],['feel part of a team','รู้สึกเป็นส่วนหนึ่งของทีม','👥'],['meet new people','พบเจอผู้คนใหม่ๆ','👋']]}
+ {th:'ปัญหาในสังคม',en:'Stage 1 · Problems',ic:'🌍',c:'#ff5d4f',s:'#c23b30',
+  praise:[['World Watcher!','เยี่ยมมาก! หนูออกเสียงคำศัพท์เรื่องปัญหาสังคมและสิ่งแวดล้อมได้ชัดเจนสุดๆ เข้าใจโลกรอบตัวแล้ว 🌍'],['Great Effort!','เก่งมาก! ออกเสียงได้ดีหลายคำแล้ว ฝึกคำที่ยังไม่ครบ 3 ดาวอีกนิดนะ'],['Keep Going!','เริ่มต้นได้ดี! ลองฟังเสียงช้าๆ แล้วพูดตามอีกรอบ หนูทำได้แน่นอน']],
+  w:[['homelessness','การไร้ที่อยู่อาศัย','🏚️','/ˈhəʊmləsnəs/'],['hunger','ความหิวโหย','🍽️','/ˈhʌŋɡə/'],['starvation','การอดอยาก','🥣','/stɑːˈveɪʃn/'],['illiteracy','การไม่รู้หนังสือ','📖','/ɪˈlɪtərəsi/'],['poverty','ความยากจน','🪙','/ˈpɒvəti/'],['disabled people','ผู้พิการ','♿','/dɪsˈeɪbld ˈpiːpl/'],['elderly people','ผู้สูงอายุ','👵','/ˈeldəli ˈpiːpl/'],['animal cruelty','การทารุณกรรมสัตว์','🐕','/ˈænɪml ˈkruːəlti/'],['abandoned animals','สัตว์ที่ถูกทอดทิ้ง','🐈','/əˈbændənd ˈænɪmlz/'],['endangered species','สัตว์ใกล้สูญพันธุ์','🐼','/ɪnˈdeɪndʒəd ˈspiːʃiːz/'],['climate change','การเปลี่ยนแปลงสภาพภูมิอากาศ','🌡️','/ˈklaɪmət tʃeɪndʒ/'],['global warming','ภาวะโลกร้อน','🔥','/ˈɡləʊbl ˈwɔːmɪŋ/'],['environmental issues','ปัญหาสิ่งแวดล้อม','🌳','/ɪnˌvaɪrənˈmentl ˈɪʃuːz/'],['litter','ขยะ (ที่ทิ้งเกลื่อน)','🗑️','/ˈlɪtə/'],['waste','ขยะ ของเสีย','🚮','/weɪst/'],['pollution','มลพิษ','🏭','/pəˈluːʃn/'],['natural disasters','ภัยธรรมชาติ','🌪️','/ˈnætʃrəl dɪˈzɑːstəz/']]},
+ {th:'องค์กรและผู้ช่วยเหลือ',en:'Stage 2 · Organizations',ic:'🏢',c:'#2b9bf4',s:'#1a6fb3',
+  praise:[['Super Organizer!','สุดยอด! หนูรู้จักองค์กรช่วยเหลือสังคมและออกเสียงได้เหมือนเจ้าของภาษาเลย 🏢'],['Nice Work!','ดีมาก! ออกเสียงชื่อองค์กรได้ดีแล้ว ลองฝึกคำยาวๆ อีกนิดนะ'],['You Can Do It!','ไม่เป็นไรนะ คำในด่านนี้ยาว ลองฟังทีละช่วงแล้วพูดตามอีกครั้ง']],
+  w:[['charity','องค์กรการกุศล','💝','/ˈtʃærəti/'],['NGO','องค์กรนอกภาครัฐ','🏛️','/ˌen dʒiː ˈəʊ/'],['non-governmental organization','องค์กรนอกภาครัฐ','🌐','/ˌnɒn ˌɡʌvnˈmentl ˌɔːɡənaɪˈzeɪʃn/'],['non-profit organization','องค์กรไม่แสวงหาผลกำไร','🤝','/ˌnɒn ˈprɒfɪt ˌɔːɡənaɪˈzeɪʃn/'],['shelter','สถานพักพิง','🏠','/ˈʃeltə/'],['volunteer','อาสาสมัคร','🙋','/ˌvɒlənˈtɪə/'],['drive','การรณรงค์รับบริจาค','📦','/draɪv/']]},
+ {th:'การลงมือทำ',en:'Stage 3 · Actions',ic:'🙌',c:'#ff9b1a',s:'#c76f00',
+  praise:[['Action Hero!','ยอดเยี่ยม! หนูออกเสียงคำกริยาการช่วยเหลือได้คล่องมาก พร้อมลงมือสร้างความเปลี่ยนแปลงแล้ว 🙌'],['Well Done!','เก่งมาก! ด่านนี้มีคำเยอะ แต่หนูทำได้ดีมาก ฝึกเพิ่มอีกนิดจะครบ 3 ดาว'],['Don’t Give Up!','สู้ๆ นะ! ด่านนี้คำเยอะที่สุด ค่อยๆ ฝึกทีละคำ หนูทำได้']],
+  w:[['volunteer','เป็นอาสาสมัคร','🦺','/ˌvɒlənˈtɪə/'],['adopt','รับเลี้ยง','🐶','/əˈdɒpt/'],['collect supplies','รวบรวมสิ่งของ','📦','/kəˈlekt səˈplaɪz/'],['collect clothes','รวบรวมเสื้อผ้า','👕','/kəˈlekt kləʊðz/'],['distribute food','แจกจ่ายอาหาร','🥫','/dɪˈstrɪbjuːt fuːd/'],['distribute water','แจกจ่ายน้ำ','💧','/dɪˈstrɪbjuːt ˈwɔːtə/'],['donate money','บริจาคเงิน','💵','/dəʊˈneɪt ˈmʌni/'],['donate time','บริจาคเวลา','⏰','/dəʊˈneɪt taɪm/'],['raise money','ระดมทุน','💰','/reɪz ˈmʌni/'],['participate','เข้าร่วม','🙋‍♀️','/pɑːˈtɪsɪpeɪt/'],['support a campaign','สนับสนุนการรณรงค์','📣','/səˈpɔːt ə kæmˈpeɪn/'],['spend time','ใช้เวลา (ทำ…)','🕒','/spend taɪm/'],['deal with','จัดการ รับมือกับ','🧰','/diːl wɪð/'],['tackle','จัดการ (ปัญหา)','🏈','/ˈtækl/'],['address a problem','แก้ไขปัญหา','🔧','/əˈdres ə ˈprɒbləm/'],['avoid','หลีกเลี่ยง','🚧','/əˈvɔɪd/'],['prevent','ป้องกัน','🛡️','/prɪˈvent/'],['end','ยุติ','🏁','/end/'],['stop','หยุด','✋','/stɒp/'],['help','ช่วยเหลือ','🆘','/help/'],['assist','ช่วยเหลือ','🤲','/əˈsɪst/'],['educate','ให้ความรู้','🎓','/ˈedʒukeɪt/'],['teach','สอน','🧑‍🏫','/tiːtʃ/'],['feed','ให้อาหาร','🍼','/fiːd/'],['protect','ปกป้อง','🐢','/prəˈtekt/'],['recycle','รีไซเคิล','♻️','/ˌriːˈsaɪkl/'],['share','แบ่งปัน','🍰','/ʃeə/'],['give','ให้','🎁','/ɡɪv/']]},
+ {th:'แรงจูงใจ',en:'Stage 4 · Motivation',ic:'💖',c:'#ee4f9f',s:'#b52a71',
+  praise:[['Change Maker!','สุดยอดไปเลย! หนูพูดถึงแรงจูงใจในการเป็นอาสาสมัครได้ชัดเจน You really make a difference! 💖'],['Awesome!','เก่งมาก! ออกเสียงวลียาวๆ ได้ดีแล้ว อีกนิดเดียวจะสมบูรณ์แบบ'],['Believe in Yourself!','เชื่อมั่นในตัวเองนะ! ลองฟังเสียงช้าแล้วพูดตามทีละคำ']],
+  w:[['care about','ใส่ใจ ห่วงใย','❤️','/keər əˈbaʊt/'],['feel for','เห็นใจ','🥺','/ˈfiːl fɔː/'],['be concerned about','เป็นห่วงเรื่อง…','😟','/bi kənˈsɜːnd əˈbaʊt/'],['feel strongly for','รู้สึกห่วงใยอย่างมาก','💗','/fiːl ˈstrɒŋli fɔː/'],['make a difference','สร้างความเปลี่ยนแปลง','✨','/meɪk ə ˈdɪfrəns/'],['boost your confidence','เพิ่มความมั่นใจ','💪','/buːst jɔː ˈkɒnfɪdəns/'],['improve your self-esteem','เพิ่มความภูมิใจในตนเอง','😊','/ɪmˈpruːv jɔː ˌself ɪˈstiːm/'],['get credits','ได้หน่วยกิต','📜','/ɡet ˈkredɪts/'],['get points','ได้คะแนน','💯','/ɡet pɔɪnts/'],['improve your college application','ทำให้ใบสมัครเข้ามหาวิทยาลัยดีขึ้น','🎓','/ɪmˈpruːv jɔː ˈkɒlɪdʒ ˌæplɪˈkeɪʃn/'],['learn','เรียนรู้','📚','/lɜːn/'],['find new interests','ค้นพบความสนใจใหม่ๆ','🔍','/faɪnd njuː ˈɪntrəsts/'],['bond','สร้างความผูกพัน','🫂','/bɒnd/'],['create team spirit','สร้างจิตวิญญาณการทำงานเป็นทีม','🏆','/kriˈeɪt tiːm ˈspɪrɪt/'],['feel part of a team','รู้สึกเป็นส่วนหนึ่งของทีม','👥','/fiːl pɑːt əv ə tiːm/'],['meet new people','พบเจอผู้คนใหม่ๆ','👋','/miːt njuː ˈpiːpl/']]}
 ];
-const MAXT=3,$=i=>document.getElementById(i),app=$('app');
+const CHEER=[['Excellent!','ยอดเยี่ยม'],['Awesome!','สุดยอด'],['Perfect!','สมบูรณ์แบบ'],['Brilliant!','เก่งมาก'],['Amazing!','เยี่ยมไปเลย']];
+const MAXT=3,BONUS_N=6,$=i=>document.getElementById(i),app=$('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const st3=n=>[1,2,3].map(k=>`<span class="${k<=n?'star':'off'}">★</span>`).join('');
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
-/* ---------- storage ---------- */
-let name='',prog={};
-const key=()=>'u6speak:'+name.trim().toLowerCase();
-const load=()=>{try{prog=JSON.parse(localStorage.getItem(key()))||{}}catch(e){prog={}}};
-const save=()=>{try{localStorage.setItem(key(),JSON.stringify(prog));localStorage.setItem('u6speak:last',name)}catch(e){}};
-try{name=localStorage.getItem('u6speak:last')||''}catch(e){}
-load();
-const best=(si)=>prog[si]||{};
-const stageStars=si=>Object.values(best(si)).reduce((a,b)=>a+b,0);
-const total=()=>S.reduce((a,_,i)=>a+stageStars(i),0);
-const maxAll=S.reduce((a,s)=>a+s.w.length*3,0);
-const updTot=()=>$('tot').textContent=total();
-
-/* ---------- audio: speaking ---------- */
-let voice=null,tts=null;
-const pickVoice=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));voice=v.find(v=>/en[-_]US/i.test(v.lang)&&/Google|Samantha|Aria|Jenny|Natural/i.test(v.name))||v.find(v=>/en[-_]US/i.test(v.lang))||v[0]||null};
-if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
-const say=(t,slow)=>{
-  if(voice){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=slow?.6:.9;speechSynthesis.speak(u);return}
-  if(tts){tts.speak(t,{rate:slow?.7:1,language:'en'}).catch(()=>{});return}
-  if('speechSynthesis' in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=slow?.6:.9;speechSynthesis.speak(u)}
-};
-
-/* ---------- audio: listening ---------- */
-let rec='wait',dict=null,onHeard=null,heardBuf='',listening=false,timer=0;
+/* ===== เปิดใน Chrome / Safari ===== */
+const ua=navigator.userAgent,isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),isAnd=/Android/i.test(ua);
 const inClaude=!!window.claude?.use;
+const isLine=/\bLine\//i.test(ua);
+const inApp=isLine||/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|musical_ly|KAKAOTALK|Twitter|; wv\)/i.test(ua);
 const NSR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(isLine&&!inClaude&&!/openExternalBrowser=1/.test(location.search)){location.replace(location.origin+location.pathname+'?openExternalBrowser=1')}
+function copyLink(btn){navigator.clipboard?.writeText(SITE).then(()=>btn.textContent='คัดลอกแล้ว ✓').catch(()=>btn.textContent=SITE)}
+{
+  let t='',b='';
+  if(inClaude){t='เปิดแอพใน Chrome หรือ Safari เพื่อใช้ไมค์ตรวจเสียง และส่งคะแนนเข้าตารางของครู';b=`<a class="btn" href="${SITE}" target="_blank" rel="noopener">เปิดใน Chrome / Safari</a>`}
+  else if(inApp&&isAnd){t='คุณกำลังเปิดในแอพแชท ไมค์อาจใช้ไม่ได้ กดปุ่มเพื่อเปิดใน Chrome';b=`<a class="btn" href="intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;end">เปิดใน Chrome</a>`}
+  else if(inApp&&isIOS){t='คุณกำลังเปิดในแอพแชท กดปุ่ม ⋯ หรือ แชร์ ที่มุมจอ แล้วเลือก “เปิดใน Safari” หรือคัดลอกลิงก์ไปวางใน Safari';b='<button class="btn" id="cpl">คัดลอกลิงก์</button>'}
+  else if(!NSR){t='เบราว์เซอร์นี้ตรวจเสียงพูดไม่ได้ แนะนำให้เปิดลิงก์ใน '+(isIOS?'Safari':'Chrome');b='<button class="btn" id="cpl">คัดลอกลิงก์</button>'}
+  if(t){$('open').hidden=false;$('openT').textContent=t;$('openB').innerHTML=b;const c=$('cpl');if(c)c.onclick=()=>copyLink(c)}
+}
+
+/* ===== ข้อมูลนักเรียน ===== */
+let me={id:'',name:'',cls:''},prog={},bonus={},sent=null;
+const key=()=>'u6speak2:'+me.id;
+function load(){try{const d=JSON.parse(localStorage.getItem(key()))||{};prog=d.prog||{};bonus=d.bonus||{};sent=d.sent??null;if(!me.name&&d.me)me.name=d.me.name||'';if(!me.cls&&d.me)me.cls=d.me.cls||''}catch(e){prog={};bonus={};sent=null}}
+function save(){if(!me.id)return;try{localStorage.setItem(key(),JSON.stringify({prog,bonus,sent,me}));localStorage.setItem('u6speak2:last',JSON.stringify(me))}catch(e){}}
+try{const l=JSON.parse(localStorage.getItem('u6speak2:last'));if(l&&l.id)me=l}catch(e){}
+if(me.id)load();
+const best=si=>prog[si]||{};
+const stageStars=si=>Object.values(best(si)).reduce((a,b)=>a+b,0);
+const pronStars=()=>S.reduce((a,_,i)=>a+stageStars(i),0);
+const bonusStars=()=>Object.values(bonus).reduce((a,b)=>a+b,0);
+const maxAll=S.reduce((a,s)=>a+s.w.length*3,0);
+const stageDone=si=>Object.keys(best(si)).length>=S[si].w.length;
+const allDone=()=>S.every((_,i)=>stageDone(i));
+const score15=()=>Math.round(pronStars()/maxAll*FULL*2)/2;
+const updTot=()=>$('tot').textContent=pronStars()+bonusStars();
+
+/* ===== เสียงอ่าน ===== */
+let voice=null,tts=null;
+const pickVoice=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));voice=v.find(v=>/en[-_](US|GB)/i.test(v.lang)&&/Google|Samantha|Daniel|Aria|Jenny|Natural/i.test(v.name))||v.find(v=>/en[-_]US/i.test(v.lang))||v[0]||null};
+if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+const synth=(t,slow)=>{
+  if(!('speechSynthesis' in window)){hint('อุปกรณ์นี้เล่นเสียงไม่ได้ ลองเปิดด้วย Chrome หรือ Safari นะ');return}
+  try{speechSynthesis.cancel();speechSynthesis.resume();const u=new SpeechSynthesisUtterance(t);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';u.rate=slow?.6:.9;
+    let ok=false;u.onstart=()=>ok=true;speechSynthesis.speak(u);
+    setTimeout(()=>{if(!ok&&!speechSynthesis.speaking)hint('ไม่มีเสียง? ตรวจว่าเปิดเสียงมือถือแล้ว และไม่ได้เปิดโหมดเงียบ')},1500)}catch(e){}
+};
+const say=(t,slow)=>{if(tts){tts.speak(t,{rate:slow?.7:1,language:'en'}).catch(e=>{if(e&&e.code==='not_granted')tts=null;synth(t,slow)});return}synth(t,slow)};
+
+/* ===== ฟังเสียงพูด ===== */
+let rec='wait',dict=null,onHeard=null,heardBuf='',listening=false,timer=0,nrec=null;
 if(inClaude){
   window.claude.use('tts').then(t=>{tts=t}).catch(()=>{});
   window.claude.use('dictation').then(d=>{
@@ -170,29 +226,27 @@ if(inClaude){
       d.onPartial(({text})=>{if(listening)showHeard(heardBuf+' '+text)});
       d.onFinal(({text})=>{if(!listening)return;heardBuf=(heardBuf+' '+text).trim();showHeard(heardBuf);clearTimeout(timer);timer=setTimeout(stopListen,700)});
       d.onState(({state})=>{if(state==='idle'&&listening)finishListen()});
-    }else rec=NSR?'native':'self';
+    }else rec='self';
     refreshMic();
-  }).catch(()=>{rec=NSR?'native':'self';refreshMic()});
-  setTimeout(()=>{if(rec==='wait'){rec=NSR?'native':'self';refreshMic()}},8000);
+  }).catch(()=>{rec='self';refreshMic()});
+  setTimeout(()=>{if(rec==='wait'){rec='self';refreshMic()}},8000);
 }else rec=NSR?'native':'self';
 
-let nrec=null;
 function startListen(){
   heardBuf='';showHeard('');
   if(rec==='dict'){
     listening=true;setMic(true);
-    dict.start().catch(e=>{listening=false;setMic(false);if(e&&e.code==='not_granted'||e==='not_granted'){rec='self';refreshMic()}else hint('เปิดไมค์ไม่ได้ ลองกดอีกครั้งนะ')});
+    dict.start().catch(e=>{listening=false;setMic(false);if(e&&e.code==='not_granted'){rec='self';refreshMic()}else hint('เปิดไมค์ไม่ได้ ลองกดอีกครั้งนะ')});
     timer=setTimeout(stopListen,6000);return;
   }
   if(rec==='native'){
     nrec=new NSR();nrec.lang='en-US';nrec.interimResults=true;nrec.maxAlternatives=5;
     let alts=[];
-    nrec.onresult=e=>{const r=e.results[e.results.length-1];showHeard(r[0].transcript);if(r.isFinal){alts=[...r].map(a=>a.transcript)}};
-    nrec.onerror=e=>{if(/not-allowed|service-not-allowed/.test(e.error)){rec='self';listening=false;setMic(false);refreshMic()}};
-    nrec.onend=()=>{if(!listening)return;listening=false;setMic(false);heardBuf=alts[0]||$('heard').dataset.t||'';onHeard&&onHeard(alts.length?alts:[heardBuf])};
+    nrec.onresult=e=>{const r=e.results[e.results.length-1];showHeard(r[0].transcript);if(r.isFinal)alts=[...r].map(a=>a.transcript)};
+    nrec.onerror=e=>{if(/not-allowed|service-not-allowed/.test(e.error)){listening=false;setMic(false);hint('ไมค์ถูกปิดอยู่ กดอนุญาตให้ใช้ไมค์ในการตั้งค่าเบราว์เซอร์ แล้วลองใหม่')}};
+    nrec.onend=()=>{if(!listening)return;listening=false;setMic(false);heardBuf=alts[0]||$('heard')?.dataset.t||'';onHeard&&onHeard(alts.length?alts:[heardBuf])};
     listening=true;setMic(true);
     try{nrec.start()}catch(e){listening=false;setMic(false)}
-    return;
   }
 }
 function stopListen(){clearTimeout(timer);if(rec==='dict'&&listening){dict.stop().catch(()=>{}).finally(()=>{if(listening)finishListen()})}else if(nrec)try{nrec.stop()}catch(e){}}
@@ -201,7 +255,7 @@ function showHeard(t){const h=$('heard');if(!h)return;h.dataset.t=t.trim();h.tex
 function hint(t){const h=$('hint');if(h)h.textContent=t}
 function setMic(on){const m=$('mic');if(!m)return;m.classList.toggle('on',on);hint(on?'กำลังฟัง… พูดได้เลย แล้วแตะอีกครั้งเมื่อพูดจบ':'แตะไมค์แล้วพูดตาม')}
 
-/* ---------- scoring ---------- */
+/* ===== ให้คะแนน ===== */
 const norm=s=>s.toLowerCase().replace(/[^a-z' ]/g,' ').replace(/\s+/g,' ').trim();
 function lev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){let c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 const ratio=(a,b)=>1-lev(a,b)/Math.max(a.length,b.length,1);
@@ -214,64 +268,103 @@ function sim(target,heard){
 }
 const toStars=r=>r>=.9?3:r>=.72?2:r>=.45?1:0;
 
-/* ---------- screens ---------- */
-let cur=null; // {si, list:[idx], i, res:{idx:stars}, tries, combo}
+/* ===== เชื่อมตารางคะแนน (Google Sheet) ===== */
+async function api(params){
+  if(!API||inClaude)throw new Error('noapi');
+  const r=await fetch(API+'?'+new URLSearchParams(params),{redirect:'follow'});
+  return r.json();
+}
+
+/* ===== หน้าแรก ===== */
+let cur=null;
 function home(){
   cur=null;hideFb();updTot();
-  const modeTxt=rec==='dict'||rec==='native'?'🎙️ ตรวจการออกเสียงอัตโนมัติ':rec==='wait'?'กำลังเตรียมไมค์…':'✋ โหมดให้คะแนนตัวเอง (ไมค์ใช้ไม่ได้ในเบราว์เซอร์นี้)';
+  const modeTxt=rec==='dict'||rec==='native'?'🎙️ ตรวจการออกเสียงอัตโนมัติ':rec==='wait'?'กำลังเตรียมไมค์…':'✋ โหมดให้คะแนนตัวเอง';
   app.innerHTML=`
   <section class="hero"><div class="wrap">
     <div><h1>Make a difference</h1>
     <p>ฟังคำศัพท์ พูดตาม แล้วเก็บดาวให้ครบทุกด่าน</p>
-    <form class="namebox" id="nf"><input id="nm" placeholder="พิมพ์ชื่อ-เลขที่ของนักเรียน" value="${esc(name)}" aria-label="ชื่อนักเรียน"><button class="btn" type="submit" style="--c:var(--navy);--s:#000">บันทึกชื่อ</button></form>
-    <div class="mode" id="mode">${modeTxt}</div></div>
+    <form class="who" id="wf">
+      <label for="sid">เลขประจำตัวนักเรียน</label>
+      <div class="r"><input id="sid" inputmode="numeric" autocomplete="off" placeholder="เช่น 20691" value="${esc(me.id)}"><button class="btn navy" type="submit">ยืนยัน</button></div>
+      <label for="snm">ชื่อ - นามสกุล</label>
+      <div class="r"><input id="snm" autocomplete="off" placeholder="${API?'ระบบจะเติมให้จากเลขประจำตัว':'พิมพ์ชื่อ-นามสกุล'}" value="${esc(me.name)}"></div>
+      <div class="msg" id="wmsg">${me.id?'👋 สวัสดี '+esc(me.name||me.id)+(me.cls?' ('+esc(me.cls)+')':''):''}</div>
+    </form>
+    <div class="mode">${modeTxt}</div></div>
     <div>${MASCOT}</div>
   </div></section>
   <div class="wrap"><div class="path">${S.map((s,i)=>{const got=stageStars(i),mx=s.w.length*3,done=Object.keys(best(i)).length;return`
-    <div class="node" style="--c:${s.c};--s:${s.s};--c2:${s.c}">
-      <button class="disc" data-go="${i}" aria-label="เริ่ม${s.th}"><span class="n">${i+1}</span>${s.ic}</button>
+    <div class="node" style="--c:${s.c};--s:${s.s}">
+      <button class="disc" data-go="${i}" aria-label="เริ่ม${s.th}"><span class="n">${i+1}</span>${s.ic}${stageDone(i)?'<span class="ck">✓</span>':''}</button>
       <div><div class="en">${s.en}</div><h3>${s.th}</h3>
-      <div class="meta"><span class="star">★</span> ${got}/${mx} · ฝึกแล้ว ${done}/${s.w.length} คำ</div>
-      <div class="meter"><i style="width:${got/mx*100}%"></i></div></div>
+      <div class="meta"><span class="star">★</span> ${got}/${mx} · ฝึกแล้ว ${done}/${s.w.length} คำ${bonus[i]?` · 🎁 ${bonus[i]}/${BONUS_N}`:''}</div>
+      <div class="meter"><i style="width:${got/mx*100}%"></i></div>
+      <button class="btn bonus" data-bonus="${i}">🎁 เกมเก็บดาวโบนัส</button></div>
     </div>`}).join('')}</div>
   <div class="links"><button class="btn sun" id="rep">📊 สรุปคะแนนของฉัน</button></div></div>`;
-  $('nf').onsubmit=e=>{e.preventDefault();const v=$('nm').value.trim();if(!v)return;name=v;load();save();home()};
-  app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>start(+b.dataset.go));
-  $('rep').onclick=report;
+  $('wf').onsubmit=e=>{e.preventDefault();setStudent()};
+  $('snm').onchange=()=>{if(me.id&&$('snm').value.trim()){me.name=$('snm').value.trim();save()}};
+  app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>guard(()=>start(+b.dataset.go)));
+  app.querySelectorAll('[data-bonus]').forEach(b=>b.onclick=()=>guard(()=>bonusGame(+b.dataset.bonus)));
+  $('rep').onclick=()=>guard(report);
   scrollTo(0,0);
 }
-function refreshMic(){if(!cur){const m=$('mode');if(m)home();return}lesson(true)}
+async function setStudent(){
+  const id=$('sid').value.replace(/\D/g,''),nm=$('snm').value.trim(),m=$('wmsg');
+  if(!id){m.textContent='⚠️ กรุณากรอกเลขประจำตัวนักเรียน';$('sid').focus();return}
+  if(id!==me.id){me={id,name:nm,cls:''};load()}else if(nm)me.name=nm;
+  save();updTot();
+  if(API&&!inClaude){
+    m.textContent='กำลังค้นหาชื่อ…';
+    try{const r=await api({action:'lookup',id});
+      if(r.ok){me.name=r.name;me.cls=r.cls;$('snm').value=r.name;save();m.textContent='👋 สวัสดี '+r.name+' ('+r.cls+') เลือกด่านได้เลย'}
+      else m.textContent='⚠️ ไม่พบเลขประจำตัวนี้ในตารางของครู ตรวจเลขอีกครั้ง หรือพิมพ์ชื่อ-นามสกุลเอง';
+    }catch(e){m.textContent='เชื่อมต่อตารางคะแนนไม่ได้ พิมพ์ชื่อ-นามสกุลเองได้เลย'}
+  }else m.textContent=me.name?'👋 สวัสดี '+me.name+' เลือกด่านได้เลย':'พิมพ์ชื่อ-นามสกุลด้วยนะ';
+  if(!$('snm').value.trim()&&me.name)$('snm').value=me.name;
+}
+function guard(fn){
+  const id=$('sid')?.value.replace(/\D/g,'');
+  if(id&&id!==me.id){setStudent().then(()=>{if(me.id)fn()});return}
+  if(!me.id){const m=$('wmsg'),s=$('sid');if(m)m.textContent='⚠️ กรอกเลขประจำตัวนักเรียนแล้วกด “ยืนยัน” ก่อนนะ';if(s){s.focus();s.scrollIntoView({block:'center'})}return}
+  const nm=$('snm')?.value.trim();if(nm&&nm!==me.name){me.name=nm;save()}
+  fn();
+}
+function refreshMic(){if(!cur){if($('wf'))home();return}if(cur.type==='lesson')lesson(true)}
 
+/* ===== บทเรียน ===== */
 function start(si,only){
-  if(!name){const n=$('nm');n&&n.focus();n&&(n.placeholder='กรุณาพิมพ์ชื่อก่อนเริ่มนะ');return}
   const list=only||S[si].w.map((_,i)=>i);
-  cur={si,list,i:0,res:{},tries:0,combo:0};lesson();
+  cur={type:'lesson',si,list,i:0,res:{},tries:0,combo:0};lesson();
 }
 function lesson(keep){
   const s=S[cur.si],idx=cur.list[cur.i],w=s.w[idx];
   if(!keep)cur.tries=0;
   hideFb();
-  const selfMode=rec==='self';
+  const selfMode=rec==='self',last=cur.i===cur.list.length-1;
   app.innerHTML=`<div class="wrap" style="--c:${s.c};--s:${s.s}">
    <div class="lbar"><button class="x" id="quit" aria-label="ออก">✕</button><div class="prog"><i style="width:${cur.i/cur.list.length*100}%"></i></div><div class="combo">${cur.combo>1?'🔥'+cur.combo:''}</div></div>
    <div class="tag">${s.en} · คำที่ ${cur.i+1} จาก ${cur.list.length}</div>
    <div class="card">
      <div class="pic">${w[2]}</div>
      <div class="word">${esc(w[0])}</div>
+     <div class="ipa">${esc(w[3])}</div>
      <div class="thw">${esc(w[1])}</div>
      <div class="listen"><button class="btn sp" id="l1" aria-label="ฟังเสียง">🔊</button><button class="btn sp slow" id="l2" aria-label="ฟังช้าๆ">🐢</button></div>
-     ${selfMode?`<p class="hint" style="margin-top:18px">ฟังแล้วพูดตามดังๆ 3 ครั้ง แล้วให้ดาวตัวเองตามความมั่นใจ</p>
+     ${selfMode?`<p class="hint" id="hint" style="margin-top:18px">ฟังแล้วพูดตามดังๆ 3 ครั้ง แล้วให้ดาวตัวเองตามความมั่นใจ</p>
        <div class="self"><button class="btn ghost" data-r="1">${st3(1)} ยังไม่มั่นใจ</button><button class="btn ghost" data-r="2">${st3(2)} พอได้</button><button class="btn ok" data-r="3">${st3(3)} มั่นใจ</button></div>`
      :`<button class="btn mic" id="mic" aria-label="กดเพื่อพูด" ${rec==='wait'?'disabled':''}>${MIC}</button>
        <div class="hint" id="hint">${rec==='wait'?'กำลังเตรียมไมค์…':'แตะไมค์แล้วพูดตาม'}</div><div class="heard" id="heard"></div>`}
    </div>
-   <div style="text-align:center"><button class="skip" id="skip">ข้ามคำนี้ไปก่อน</button></div>
-   <div style="height:140px"></div></div>`;
+   <div class="nav"><button class="btn ghost" id="prev" ${cur.i===0?'disabled':''}>◀ ย้อนกลับ</button><button class="btn ghost" id="next">${last?'จบด่าน ✓':'ถัดไป ▶'}</button></div>
+   <div style="height:150px"></div></div>`;
   $('quit').onclick=()=>{if(listening)stopListen();listening=false;home()};
   $('l1').onclick=()=>say(w[0]);$('l2').onclick=()=>say(w[0],true);
-  $('skip').onclick=()=>{record(0);next()};
+  $('prev').onclick=()=>{if(listening)stopListen();listening=false;cur.i--;lesson()};
+  $('next').onclick=()=>{if(listening)stopListen();listening=false;next()};
   if(selfMode)app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>grade(+b.dataset.r,null));
-  else if($('mic'))$('mic').onclick=()=>{if(listening){stopListen();return}speechSynthesis?.cancel?.();startListen()};
+  else if($('mic'))$('mic').onclick=()=>{if(listening){stopListen();return}try{speechSynthesis.cancel()}catch(e){}startListen()};
   onHeard=alts=>{const r=Math.max(0,...alts.map(a=>sim(w[0],a)));grade(toStars(r),alts[0]||'',r)};
   if(!keep)setTimeout(()=>say(w[0]),250);
   snap();
@@ -280,11 +373,12 @@ function record(n){const idx=cur.list[cur.i];cur.res[idx]=Math.max(cur.res[idx]|
 function grade(n,heard,r){
   cur.tries++;record(n);
   if(n===3){cur.combo++;ding(true)}else{cur.combo=0;ding(n>=2)}
-  const msg=['ลองอีกครั้งนะ','เกือบแล้ว!','ดีมาก!','เยี่ยมมาก! ชัดเจน'][n];
+  const ch=pick(CHEER);
+  const msg=['ลองอีกครั้งนะ','เกือบแล้ว! Almost!','Good job! ดีมาก',`${ch[0]} ${ch[1]}`][n]+(cur.combo>2&&n===3?` 🔥 คอมโบ ${cur.combo}`:'');
   const pct=r!=null?` · ตรงกัน ${Math.round(r*100)}%`:'';
   const p=heard===null?'ให้คะแนนตัวเอง':heard?`ได้ยินว่า “${esc(heard)}”${pct}`:'ไม่ได้ยินเสียง ลองพูดดังๆ ใกล้ไมค์อีกครั้งนะ';
   const canRetry=heard!==null&&n<3&&cur.tries<MAXT;
-  showFb(n>=2,msg,st3(n),p,(canRetry?`<button class="btn ghost" id="again">พูดอีกครั้ง (${MAXT-cur.tries})</button>`:'')+`<button class="btn ${n>=2?'ok':''}" id="nx" ${n<2?'style="--c:var(--bad);--s:#a82a24"':''}>ไปต่อ</button>`);
+  showFb(n>=2,msg,st3(n),p,(canRetry?`<button class="btn ghost" id="again">พูดอีกครั้ง (${MAXT-cur.tries})</button>`:'')+`<button class="btn ${n>=2?'ok':''}" id="nx" ${n<2?'style="--c:var(--bad);--s:#a82a24"':''}>ถัดไป ▶</button>`);
   if($('again'))$('again').onclick=()=>{hideFb();showHeard('');hint('แตะไมค์แล้วพูดตาม')};
   $('nx').onclick=next;
 }
@@ -292,49 +386,111 @@ function next(){hideFb();cur.i++;if(cur.i>=cur.list.length)summary();else lesson
 function showFb(good,t,stars,p,btns){const f=$('fb');f.className='fb show '+(good?'good':'try');$('fbT').textContent=t;$('fbS').innerHTML=stars;$('fbP').innerHTML=p;$('fbB').innerHTML=btns;setTimeout(()=>$('nx')?.focus(),50)}
 function hideFb(){$('fb').className='fb'}
 
+function praiseBox(si,pc){const p=S[si].praise[pc>=85?0:pc>=60?1:2];return`<div class="praise"><div class="e">${pc>=85?'🏅':pc>=60?'🌟':'💪'}</div><div><b>${p[0]}</b>${p[1]}</div></div>`}
 function summary(){
-  const s=S[cur.si],got=cur.list.reduce((a,i)=>a+(cur.res[i]||0),0),mx=cur.list.length*3,pc=Math.round(got/mx*100);
-  const word=pc>=90?'สุดยอด! ออกเสียงได้ดีมาก':pc>=75?'เก่งมาก! อีกนิดเดียว':pc>=50?'ดีแล้ว ฝึกอีกหน่อยนะ':'สู้ๆ ลองฝึกอีกรอบนะ';
-  const weak=cur.list.filter(i=>(prog[cur.si]?.[i]||0)<3);
+  const si=cur.si,s=S[si],got=cur.list.reduce((a,i)=>a+(cur.res[i]||0),0),mx=cur.list.length*3,pc=Math.round(got/mx*100);
+  const weak=s.w.map((_,i)=>i).filter(i=>(prog[si]?.[i]||0)<3);
+  const finished=allDone();
   app.innerHTML=`<div class="wrap" style="--c:${s.c};--s:${s.s}">
    <div class="big"><div class="tag">${s.en} · ${s.th}</div><div class="bigstars">${st3(pc>=90?3:pc>=70?2:pc>=40?1:0)}</div>
-   <div class="score">${pc}%</div><h2 style="margin-top:8px">${word}</h2>
-   <p class="th" style="color:var(--mute);margin:6px 0 0">ได้ <span class="star">★</span> ${got} จาก ${mx} ดาว</p></div>
-   <div class="acts">${weak.length?`<button class="btn" id="weak">ฝึกคำที่ยังไม่ได้ 3 ดาว (${weak.length})</button>`:''}<button class="btn ghost" id="again2">เล่นด่านนี้ใหม่</button><button class="btn ok" id="hm">กลับแผนที่ด่าน</button></div>
-   <div class="list">${cur.list.map(i=>{const w=s.w[i];return`<div class="row"><div class="e">${w[2]}</div><div><b>${esc(w[0])}</b><span>${esc(w[1])}</span></div><div class="stars">${st3(cur.res[i]||0)}</div></div>`}).join('')}</div>
+   <div class="score">${pc}%</div>
+   <p class="th" style="color:var(--mute);margin:6px 0 0">รอบนี้ได้ <span class="star">★</span> ${got} จาก ${mx} ดาว</p></div>
+   ${praiseBox(si,pc)}
+   <div class="acts"><button class="btn navy" id="bg">🎁 เล่นเกมเก็บดาวโบนัส</button>${weak.length?`<button class="btn" id="weak">ฝึกคำที่ยังไม่ได้ 3 ดาว (${weak.length})</button>`:''}<button class="btn ghost" id="again2">เล่นด่านนี้ใหม่</button><button class="btn ok" id="hm">${finished?'ดูคะแนนเต็ม 15':'กลับแผนที่ด่าน'}</button></div>
+   <div class="list">${cur.list.map(i=>{const w=s.w[i];return`<div class="row"><div class="e">${w[2]}</div><div><b>${esc(w[0])}</b><span>${esc(w[3])} · ${esc(w[1])}</span></div><div class="stars">${st3(cur.res[i]||0)}</div></div>`}).join('')}</div>
    <div style="height:30px"></div></div>`;
-  const si=cur.si;
+  $('bg').onclick=()=>bonusGame(si);
   if($('weak'))$('weak').onclick=()=>start(si,weak);
-  $('again2').onclick=()=>start(si);$('hm').onclick=home;
+  $('again2').onclick=()=>start(si);$('hm').onclick=finished?report:()=>home();
   if(pc>=70)confetti();fanfare();scrollTo(0,0);cur=null;snap();
-}
-function report(){
-  hideFb();const t=total(),pc=Math.round(t/maxAll*100);
-  const d=new Date(),ds=d.toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'});
-  app.innerHTML=`<div class="wrap">
-   <div class="big"><div class="tag">สรุปคะแนน · ${esc(ds)}</div><h2>${esc(name||'นักเรียน')}</h2>
-   <div class="score" style="--c:var(--orange);margin-top:10px">${pc}%</div>
-   <p class="th" style="margin:6px 0 0"><span class="star">★</span> ${t} จาก ${maxAll} ดาว</p></div>
-   <div class="box"><div class="bars">${S.map((s,i)=>{const g=stageStars(i),m=s.w.length*3;return`<div class="bar"><div>${s.ic} ${s.th}</div><div class="t"><i style="width:${g/m*100}%;background:${s.c}"></i></div><div style="text-align:right">★ ${g}/${m}</div></div>`}).join('')}</div></div>
-   <div class="acts"><button class="btn sun" id="cp">คัดลอกผลส่งครู</button><button class="btn ok" id="hm">กลับแผนที่ด่าน</button></div>
-   <p class="note" id="cpn">คะแนนเก็บไว้ในเครื่องนี้ตามชื่อที่พิมพ์ กด “คัดลอกผลส่งครู” แล้ววางในแชทหรือ Google Classroom</p>
-  </div>`;
-  $('hm').onclick=home;
-  $('cp').onclick=()=>{const txt=`Unit 6 Make a difference ฝึกออกเสียง\nชื่อ: ${name}\nวันที่: ${ds}\n`+S.map((s,i)=>`ด่าน ${i+1} ${s.en.split('· ')[1]}: ${stageStars(i)}/${s.w.length*3} ดาว`).join('\n')+`\nรวม: ${t}/${maxAll} ดาว (${pc}%)`;
-    navigator.clipboard.writeText(txt).then(()=>$('cpn').textContent='คัดลอกแล้ว นำไปวางส่งครูได้เลย').catch(()=>{$('cpn').textContent=txt;$('cpn').style.whiteSpace='pre-line'})};
-  scrollTo(0,0);
+  if(finished)submit(true);
 }
 
-/* ---------- sounds & fun ---------- */
+/* ===== เกมเก็บดาวโบนัส ===== */
+function bonusGame(si){
+  const s=S[si],qs=shuffle(s.w.map((_,i)=>i)).slice(0,BONUS_N);
+  cur={type:'bonus',si,qs,i:0,got:0};bonusQ();
+}
+function bonusQ(){
+  const s=S[cur.si],ans=cur.qs[cur.i],w=s.w[ans];
+  const others=shuffle(s.w.map((_,i)=>i).filter(i=>i!==ans&&s.w[i][0]!==w[0])).slice(0,3);
+  const opts=shuffle([ans,...others]);
+  hideFb();
+  app.innerHTML=`<div class="wrap" style="--c:${s.c};--s:${s.s}">
+   <div class="lbar"><button class="x" id="quit" aria-label="ออก">✕</button><div class="prog"><i style="width:${cur.i/cur.qs.length*100}%"></i></div><div class="combo">🎁${cur.got}</div></div>
+   <div class="tag">เกมเก็บดาวโบนัส · ${s.en} · ข้อ ${cur.i+1}/${cur.qs.length}</div>
+   <div class="card"><h2>ฟังแล้วเลือกคำที่ได้ยิน</h2>
+     <div class="listen"><button class="btn sp" id="l1" aria-label="ฟังเสียง">🔊</button><button class="btn sp slow" id="l2" aria-label="ฟังช้าๆ">🐢</button></div>
+     <div class="opts">${opts.map(i=>`<button class="opt" data-o="${i}"><span class="e">${s.w[i][2]}</span>${esc(s.w[i][0])}</button>`).join('')}</div>
+   </div><div style="height:150px"></div></div>`;
+  $('quit').onclick=()=>home();
+  $('l1').onclick=()=>say(w[0]);$('l2').onclick=()=>say(w[0],true);
+  app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
+    const ok=+b.dataset.o===ans;
+    app.querySelectorAll('[data-o]').forEach(x=>{x.disabled=true;if(+x.dataset.o===ans)x.classList.add('right')});
+    if(!ok)b.classList.add('wrong');else cur.got++;
+    ding(ok);
+    showFb(ok,ok?pick(CHEER).join(' ')+' +1 ⭐':'ยังไม่ใช่นะ',ok?'<span class="star">★</span>':'',`คำตอบ: ${esc(w[0])} ${esc(w[3])} = ${esc(w[1])}`,`<button class="btn ${ok?'ok':''}" id="nx" ${ok?'':'style="--c:var(--bad);--s:#a82a24"'}>ถัดไป ▶</button>`);
+    $('nx').onclick=()=>{cur.i++;if(cur.i>=cur.qs.length)bonusEnd();else bonusQ()};
+  });
+  setTimeout(()=>say(w[0]),300);
+}
+function bonusEnd(){
+  const si=cur.si,s=S[si],g=cur.got;
+  bonus[si]=Math.max(bonus[si]||0,g);save();updTot();hideFb();
+  app.innerHTML=`<div class="wrap" style="--c:${s.c};--s:${s.s}">
+   <div class="big"><div class="tag">เกมเก็บดาวโบนัส · ${s.th}</div><div class="bigstars">${'<span class="star">★</span>'.repeat(g)}${'<span style="color:var(--line)">★</span>'.repeat(BONUS_N-g)}</div>
+   <div class="score">${g}/${BONUS_N}</div><h2 style="margin-top:8px">${g===BONUS_N?'Perfect listening! ฟังเก่งมาก':g>=4?'Great ears! หูไวมาก':'ฟังอีกรอบได้นะ สู้ๆ'}</h2>
+   <p class="note">ดาวโบนัสสูงสุดของด่านนี้: ${bonus[si]}/${BONUS_N} (ดาวโบนัสไม่นับรวมในคะแนน 15)</p></div>
+   <div class="acts"><button class="btn navy" id="bg">เล่นอีกครั้ง</button><button class="btn ok" id="hm">กลับแผนที่ด่าน</button></div></div>`;
+  $('bg').onclick=()=>bonusGame(si);$('hm').onclick=()=>home();
+  if(g>=4)confetti();fanfare();cur=null;
+}
+
+/* ===== สรุปคะแนน ===== */
+function report(){
+  hideFb();cur=null;
+  const t=pronStars(),sc=score15(),done=allDone(),left=S.reduce((a,s,i)=>a+s.w.length-Object.keys(best(i)).length,0);
+  const ds=new Date().toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'});
+  app.innerHTML=`<div class="wrap">
+   <div class="big"><div class="tag">สรุปคะแนน · ${esc(ds)}</div><h2>${esc(me.name||'นักเรียน')}</h2><p class="note" style="margin:4px 0 0">เลขประจำตัว ${esc(me.id)}${me.cls?' · '+esc(me.cls):''}</p></div>
+   <div class="full">
+     <div><b><span class="star">★</span>${t}</b><span>ดาวออกเสียง จาก ${maxAll}</span></div>
+     <div class="k"><b>${sc}</b><span>คะแนน Pronunciation เต็ม ${FULL}</span></div>
+     <div><b>🎁${bonusStars()}</b><span>ดาวโบนัส</span></div>
+   </div>
+   ${done?`<div class="praise" style="--c:var(--ok)"><div class="e">🎉</div><div><b>Unit 6 Complete!</b>เรียนครบทั้ง 4 ด่านแล้ว คะแนนของหนูคือ ${sc} จากคะแนนเต็ม ${FULL} คะแนน</div></div>`:`<p class="note">ยังเหลืออีก ${left} คำ ฝึกให้ครบทั้ง 4 ด่านเพื่อส่งคะแนนให้ครู</p>`}
+   <div class="box"><div class="bars">${S.map((s,i)=>{const g=stageStars(i),m=s.w.length*3;return`<div class="bar"><div>${s.ic} ${s.th}${stageDone(i)?' ✓':''}</div><div class="t"><i style="width:${g/m*100}%;background:${s.c}"></i></div><div style="text-align:right">★ ${g}/${m}</div></div>`}).join('')}</div></div>
+   <div class="sync" id="sync">${sent!=null?`✓ ส่งคะแนน ${sent}/${FULL} เข้าตารางของครูแล้ว`:''}</div>
+   <div class="acts"><button class="btn sun" id="send" ${done?'':'disabled'}>📤 ส่งคะแนนให้ครู</button><button class="btn ghost" id="cp">คัดลอกผล</button><button class="btn ok" id="hm">กลับแผนที่ด่าน</button></div>
+   <p class="note">ฝึกซ้ำได้เรื่อยๆ ระบบจะเก็บคะแนนที่ดีที่สุดไว้</p>
+  </div>`;
+  $('hm').onclick=()=>home();
+  $('send').onclick=()=>submit(false);
+  $('cp').onclick=()=>{const txt=`Unit 6 Make a difference (Pronunciation)\nเลขประจำตัว: ${me.id}\nชื่อ: ${me.name}\n`+S.map((s,i)=>`ด่าน ${i+1}: ${stageStars(i)}/${s.w.length*3} ดาว`).join('\n')+`\nรวม ${t}/${maxAll} ดาว\nคะแนน ${sc}/${FULL}`;
+    navigator.clipboard?.writeText(txt).then(()=>$('cp').textContent='คัดลอกแล้ว ✓').catch(()=>{$('sync').textContent=txt;$('sync').style.whiteSpace='pre-line'})};
+  scrollTo(0,0);
+}
+async function submit(auto){
+  const sc=score15(),show=t=>{const e=$('sync');if(e)e.textContent=t};
+  if(!API||inClaude){if(!auto)show(inClaude?'ส่งคะแนนได้เมื่อเปิดแอพใน Chrome หรือ Safari (กดปุ่มด้านบน)':'ยังไม่ได้เชื่อมตารางคะแนน กด “คัดลอกผล” แล้วส่งให้ครูแทนนะ');return}
+  if(auto&&sent!=null&&sent>=sc)return;
+  show('กำลังส่งคะแนน…');
+  try{const r=await api({action:'submit',id:me.id,name:me.name,score:sc,stars:pronStars(),max:maxAll});
+    if(r.ok){sent=Math.max(sent??0,Number(r.score??sc));save();show(r.written?`✓ ส่งคะแนน ${sc}/${FULL} เข้าตารางของครูแล้ว`:`✓ ในตารางมีคะแนน ${r.score}/${FULL} ซึ่งดีกว่าหรือเท่ากันอยู่แล้ว`)}
+    else show('⚠️ ส่งไม่สำเร็จ: '+(r.error||'ไม่พบเลขประจำตัวในตาราง'));
+  }catch(e){show('⚠️ ส่งคะแนนไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วกดส่งอีกครั้ง')}
+}
+
+/* ===== เสียงประกอบ ===== */
 let ac=null;
 function tone(f,t0,d,type='sine',v=.15){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime+t0);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+t0+d);o.connect(g).connect(ac.destination);o.start(ac.currentTime+t0);o.stop(ac.currentTime+t0+d)}catch(e){}}
 function ding(ok){if(ok){tone(660,0,.15);tone(990,.1,.25)}else{tone(300,0,.2,'triangle');tone(240,.15,.25,'triangle')}}
 function fanfare(){[523,659,784,1047].forEach((f,i)=>tone(f,i*.12,.3,'triangle',.12))}
 function confetti(){const c=$('conf'),cols=['#ffc531','#ff5d4f','#2b9bf4','#ee4f9f','#2fb35a'];c.innerHTML=Array.from({length:60},(_,i)=>`<i style="left:${Math.random()*100}%;background:${cols[i%5]};animation-delay:${Math.random()*.8}s"></i>`).join('');setTimeout(()=>c.innerHTML='',3200)}
 
-/* ---------- keep place across reloads ---------- */
-function snap(){window.claude?.hot?.snapshot?.(()=>({cur}))}
-const boot=d=>{if(d&&d.cur&&name){cur=d.cur;lesson(true)}else home()};
+function snap(){window.claude?.hot?.snapshot?.(()=>({cur:cur&&cur.type==='lesson'?cur:null}))}
+const boot=d=>{if(d&&d.cur&&me.id){cur=d.cur;lesson(true)}else home()};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 }
 </script>
