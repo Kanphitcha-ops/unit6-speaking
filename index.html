@@ -178,12 +178,19 @@ const isLine=/\bLine\//i.test(ua);
 const inApp=isLine||/FBAN|FBAV|FB_IAB|Instagram|Messenger|TikTok|musical_ly|KAKAOTALK|Twitter|; wv\)/i.test(ua);
 const NSR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(isLine&&!inClaude&&!/openExternalBrowser=1/.test(location.search)){location.replace(location.origin+location.pathname+'?openExternalBrowser=1')}
+else if(inApp&&!isLine&&!inClaude){
+  let tried=false;try{tried=sessionStorage.getItem('u6open')==='1';sessionStorage.setItem('u6open','1')}catch(e){}
+  if(!tried){
+    if(isAnd)location.href=`intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(location.href)};end`;
+    else if(isIOS)location.href='x-safari-'+location.origin+location.pathname;
+  }
+}
 function copyLink(btn){navigator.clipboard?.writeText(SITE).then(()=>btn.textContent='คัดลอกแล้ว ✓').catch(()=>btn.textContent=SITE)}
 {
   let t='',b='';
   if(inClaude){t='เปิดแอพใน Chrome หรือ Safari เพื่อใช้ไมค์ตรวจเสียง และส่งคะแนนเข้าตารางของครู';b=`<a class="btn" href="${SITE}" target="_blank" rel="noopener">เปิดใน Chrome / Safari</a>`}
   else if(inApp&&isAnd){t='คุณกำลังเปิดในแอพแชท ไมค์อาจใช้ไม่ได้ กดปุ่มเพื่อเปิดใน Chrome';b=`<a class="btn" href="intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;end">เปิดใน Chrome</a>`}
-  else if(inApp&&isIOS){t='คุณกำลังเปิดในแอพแชท กดปุ่ม ⋯ หรือ แชร์ ที่มุมจอ แล้วเลือก “เปิดใน Safari” หรือคัดลอกลิงก์ไปวางใน Safari';b='<button class="btn" id="cpl">คัดลอกลิงก์</button>'}
+  else if(inApp&&isIOS){t='คุณกำลังเปิดในแอพแชท กดปุ่ม ⋯ หรือ แชร์ ที่มุมจอ แล้วเลือก “เปิดใน Safari” หรือคัดลอกลิงก์ไปวางใน Safari';b=`<a class="btn" href="x-safari-${SITE}">เปิดใน Safari</a> <button class="btn" id="cpl">คัดลอกลิงก์</button>`}
   else if(!NSR){t='เบราว์เซอร์นี้ตรวจเสียงพูดไม่ได้ แนะนำให้เปิดลิงก์ใน '+(isIOS?'Safari':'Chrome');b='<button class="btn" id="cpl">คัดลอกลิงก์</button>'}
   if(t){$('open').hidden=false;$('openT').textContent=t;$('openB').innerHTML=b;const c=$('cpl');if(c)c.onclick=()=>copyLink(c)}
 }
